@@ -39,13 +39,13 @@ jobs:
       # (./.github/actions/setup-rust-toolchain) that lives in this repo. The
       # apache org action allowlist blocks third-party actions, so the Rust
       # toolchain setup is reimplemented locally and reused here.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - uses: ./.github/actions/setup-rust-toolchain
       # Cache the cargo registry/git + build dir. actions/cache is GitHub-owned
       # so it satisfies the allowlist (Swatinem/rust-cache would not). Keyed on
       # the lockfile; the vendored OpenSSL C build in target/ is the main thing
       # worth keeping warm across runs.
-      - uses: actions/cache@v4
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: |
             ~/.cargo/registry
